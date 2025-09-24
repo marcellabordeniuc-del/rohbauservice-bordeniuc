@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Bauunternehmen KI</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      line-height: 1.6;
+      background-color: #f5f7fa;
+      color: #333;
+    }
+    header {
+      background: linear-gradient(135deg, #1e3a8a, #2563eb);
+      color: #fff;
+      padding: 2rem;
+      text-align: center;
+    }
+    header h1 {
+      margin: 0;
+      font-size: 2.5rem;
+    }
+    header p {
+      font-size: 1.2rem;
+      margin-top: 0.5rem;
+    }
+    nav {
+      background: #111827;
+      padding: 0.5rem;
+      text-align: center;
+    }
+    nav a {
+      color: #fff;
+      margin: 0 1rem;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    section {
+      max-width: 1000px;
+      margin: 2rem auto;
+      padding: 0 1rem;
+    }
+    section h2 {
+      color: #1e3a8a;
+      margin-bottom: 1rem;
+    }
+    .services {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 1.5rem;
+    }
+    .card {
+      background: #fff;
+      padding: 1.5rem;
+      border-radius: 12px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+      text-align: center;
+    }
+    .card h3 {
+      margin-bottom: 0.5rem;
+    }
+    footer {
+      background: #111827;
+      color: #fff;
+      text-align: center;
+      padding: 1rem;
+      margin-top: 2rem;
+    }
+    form {
+      display: grid;
+      gap: 1rem;
+    }
+    input, textarea, button {
+      padding: 0.8rem;
+      font-size: 1rem;
+      border: 1px solid #ccc;
+      border-radius: 8px;
+    }
+    button {
+      background: #2563eb;
+      color: #fff;
+      border: none;
+      cursor: pointer;
+      transition: background 0.3s;
+    }
+    button:hover {
+      background: #1e3a8a;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Bauen. Digital. Zukunftssicher.</h1>
+    <p>Ihr Bauunternehmen mit künstlicher Intelligenz</p>
+  </header>
+
+  <nav>
+    <a href="#about">Über uns</a>
+    <a href="#services">Leistungen</a>
+    <a href="#contact">Kontakt</a>
+  </nav>
+
+  <section id="about">
+    <h2>Über uns</h2>
+    <p>
+      Wir kombinieren traditionelles Bauhandwerk mit modernen Technologien und künstlicher Intelligenz. 
+      Unser Ziel: schnellere Bauzeiten, transparente Kosten und nachhaltige Lösungen für die Zukunft.
+    </p>
+  </section>
+
+  <section id="services">
+    <h2>Unsere Leistungen</h2>
+    <div class="services">
+      <div class="card">
+        <h3>Neubau</h3>
+        <p>Wohn- und Gewerbebauten, effizient geplant und umgesetzt.</p>
+      </div>
+      <div class="card">
+        <h3>Sanierung</h3>
+        <p>Energetische Modernisierungen nach neuesten Standards.</p>
+      </div>
+      <div class="card">
+        <h3>Modulbau</h3>
+        <p>Schnelle und flexible Bauweise durch vorgefertigte Module.</p>
+      </div>
+      <div class="card">
+        <h3>KI-Lösungen</h3>
+        <p>Digitale Zwillinge, automatisierte Angebote & Bau-Optimierung.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <h2>Kontakt</h2>
+    <form>
+      <input type="text" placeholder="Ihr Name" required />
+      <input type="email" placeholder="Ihre E-Mail" required />
+      <textarea rows="5" placeholder="Ihre Nachricht" required></textarea>
+      <button type="submit">Nachricht senden</button>
+    </form>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 Bauunternehmen KI – Alle Rechte vorbehalten.</p>
+  </footer>
+</body>
+</html>
